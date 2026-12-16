@@ -1,0 +1,27 @@
+{
+  "name": "atrophy-theme",
+  "publisher": "aestxz",
+  "displayName": "Atrophy Theme",
+  "description": "A simple dark theme designed to minimize eye strain and improve readability.",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.150.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Atrophy Tenebrae",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Atrophy Tenebrae-color-theme.json"
+      },
+      {
+        "label": "Atrophy Lux",
+        "uiTheme": "vs",
+        "path": "./themes/Atrophy Lux-color-theme.json"
+      }
+    ]
+  }
+}
