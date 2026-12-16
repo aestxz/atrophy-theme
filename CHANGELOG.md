@@ -7,6 +7,10 @@ Using [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 
 ## [Unreleased]
 
+- Documentation rework: Installation manual
+- Refined palette
+- New themes variation
+
 ## [0.1.0] 2026-12-16
 
 ### Added
